@@ -1,0 +1,26 @@
+{
+  "name": "quaver",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Serverless URL shortener + click analytics on AWS (Lambda + DynamoDB + API Gateway + Terraform)",
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "deploy": "bash scripts/deploy.sh",
+    "destroy": "cd infra && terraform destroy",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.717.0",
+    "@aws-sdk/lib-dynamodb": "^3.717.0",
+    "nanoid": "^5.0.9"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.146",
+    "@types/node": "^22.10.5",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

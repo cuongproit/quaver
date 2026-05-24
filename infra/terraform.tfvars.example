@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is gitignored.
+
+project        = "quaver"
+env            = "prod"
+region         = "us-east-1"
+
+# Generate with: openssl rand -hex 32
+api_key        = "REPLACE_WITH_A_RANDOM_HEX_STRING"
+
+base_url       = "https://qvr.yourdomain.com"
+event_ttl_days = 90
